@@ -1,4 +1,3 @@
-# Requisitos Funcionais e Não Funcionais
 RF001 | Informar histórico de consumo de energia por eletrodoméstico por meio de interface gráfica
 --- | ---
 **Complemento** | Informa ao usuário o consumo instantâneo por eletrodoméstico monitorado por meio de aplicativo para celular.
