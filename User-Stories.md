@@ -4,7 +4,7 @@ O perfil de usuário será estudado em mais detalhe a partir de entrevistas e qu
 
 Termos de Consentimento Livre e Esclarecido (TCLE) disponíveis em `./docs/PCS3573_interacao_humano-computador`.
 
-![osterwalder](https://github.com/tiagoyukio12/TCC-2019/blob/master/doc/PCS3553_laboratorio_engenharia_software_II/diagrama.jpg)
+![osterwalder](https://github.com/tiagoyukio12/TCC-2019/blob/master/doc/PCS3553_laboratorio_engenharia_software_II/osterwalder.jpg)
 
 # Epic
 Como morador, quero monitorar o consumo de energia de minha residência para reduzir gastos e utilizar a energia mais conscientemente e de forma ecológica.
