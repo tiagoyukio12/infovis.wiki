@@ -1,8 +1,8 @@
 Foram focados os seguintes RFs e NFs:
 
-RF001 | Informar histórico de consumo de energia por eletrodoméstico por meio de interface gráfica
+RF002 | Informar dados de consumo de energia por meio de linguagem natural
 --- | ---
-**Complemento** | Informa ao usuário o consumo instantâneo por eletrodoméstico monitorado por meio de aplicativo para celular.
+**Complemento** | Informa ao usuário o consumo instantâneo por eletrodoméstico monitorado por meio de interação por voz ou texto.
 
 RF003 | Alertar o usuário sobre picos de consumo total ou de equipamento
 --- | ---
@@ -15,3 +15,13 @@ RF004 | Realizar predição de consumo elétrico total
 NF005 | Garantir conformidade da predição de consumo elétrico
 --- | ---
 **Complemento** | Usar estimadores de comportamento de modelos estatísticos como Akaike Information Criterion (AIC) para definir o melhor modelo.
+
+Destes, todos foram implementados, com exceção do NF XXX.
+
+# Projeto da Solução Técnica
+Para realizar a comunicação com o usuário por meio de linguagem natural (RF002), será utilizado o Dialogflow. 
+
+Com o intuito de testar e selecionar modelos de predição, utilizou-se os datasets REDD e Smart (REFERENCIAR). O REDD (Reference Energy Disaggregation Data Set) possui granularidade temporal de um segundo, com dados de 6 residências em um período de um mês. O Smart dataset possui granularidade de 1, 15 e 30 minutos, embora possua dados de 3 anos de consumo para 7 residências.
+
+# Implementação
+Notebook jupyter
