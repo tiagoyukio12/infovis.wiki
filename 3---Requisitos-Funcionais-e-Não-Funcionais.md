@@ -10,6 +10,10 @@ RF003 | Alertar o usuário sobre picos de consumo total ou de equipamento
 --- | ---
 **Complemento** | Utiliza informações do histórico de consumo para detectar picos ou atividades atípicas e alertar o usuário por meio de notificações de texto.
 
+RF004 | Realizar predição de consumo elétrico total
+--- | ---
+**Complemento** | Informar ao usuário estimativas de consumo diário, semanal, e mensal.
+
 NF001 | Garantir integridade dos dados de consumo energético
 --- | ---
 **Complemento** | Uso de redundância espacial e temporal por meio de votação com múltiplos sensores e comparação com instantes diferentes.
@@ -25,3 +29,7 @@ NF003 | Tempo de resposta para notificação de pico de consumo
 NF004 | Garantir envio de notificação de pico de consumo durante indisponibilidade da rede local
 --- | ---
 **Complemento** | Garantir que o morador tenha conhecimento do pico de consumo por meio de aviso sonoro ou visual no próprio módulo de IoT.
+
+NF005 | Garantir conformidade da predição de consumo elétrico
+--- | ---
+**Complemento** | Usar estimadores de comportamento de modelos estatísticos como Akaike Information Criterion (AIC) para definir o melhor modelo.
