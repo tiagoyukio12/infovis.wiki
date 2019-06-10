@@ -25,3 +25,5 @@ Com o intuito de testar e selecionar modelos de predição, utilizou-se os datas
 
 # Implementação
 Notebook jupyter - possui os seguintes queries
+É necessário utilizar a versão 1.2.0 do scipy
+conda install scipy=1.2.0
