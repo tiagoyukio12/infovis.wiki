@@ -19,6 +19,7 @@ NF005 | Garantir conformidade da predição de consumo elétrico
 Destes, todos foram implementados, com exceção do NF XXX.
 
 # Projeto da Solução Técnica
+Erro quadrático entre validação e predição.
 Para realizar a comunicação com o usuário por meio de linguagem natural (RF002), será utilizado o Dialogflow. 
 
 Com o intuito de testar e selecionar modelos de predição, utilizou-se os datasets REDD e Smart (REFERENCIAR). O REDD (Reference Energy Disaggregation Data Set) possui granularidade temporal de um segundo, com dados de 6 residências em um período de um mês. O Smart dataset possui granularidade de 1, 15 e 30 minutos, embora possua dados de 3 anos de consumo para 7 residências.
