@@ -1,8 +1,8 @@
 Foram focados os seguintes RFs e NFs:
 
-RF002 | Informar dados de consumo de energia por meio de linguagem natural
+RF001 | Informar histórico de consumo de energia por eletrodoméstico por meio de interface gráfica
 --- | ---
-**Complemento** | Informa ao usuário o consumo instantâneo por eletrodoméstico monitorado por meio de interação por voz ou texto.
+**Complemento** | Informa ao usuário o consumo instantâneo por eletrodoméstico monitorado por meio de aplicativo para celular.
 
 RF003 | Alertar o usuário sobre picos de consumo total ou de equipamento
 --- | ---
