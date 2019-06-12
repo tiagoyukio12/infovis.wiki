@@ -12,11 +12,19 @@ RF004 | Realizar predição de consumo elétrico total
 --- | ---
 **Complemento** | Informar ao usuário estimativas de consumo diário, semanal, e mensal.
 
+NF001 | Garantir integridade dos dados de consumo energético
+--- | ---
+**Complemento** | Uso de redundância espacial e temporal por meio de votação com múltiplos sensores e comparação com instantes diferentes.
+
+NF002 | Armazenar dados de consumo em plataforma não-volátil
+--- | ---
+**Complemento** | Armazenar dados sobre medições dos sensores em nuvem.
+
 NF005 | Garantir conformidade da predição de consumo elétrico
 --- | ---
 **Complemento** | Usar estimadores de comportamento de modelos estatísticos como Akaike Information Criterion (AIC) para definir o melhor modelo.
 
-Destes, todos foram implementados, com exceção do NF XXX.
+Destes, todos foram implementados, com exceção do NF 001 (falar sobre redundâncias).
 
 # Projeto da Solução Técnica
 Erro quadrático entre validação e predição.
