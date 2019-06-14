@@ -32,7 +32,13 @@ Para realizar a comunicação com o usuário por meio de linguagem natural (RF00
 
 Com o intuito de testar e selecionar modelos de predição, utilizou-se os datasets REDD e Smart (REFERENCIAR). O REDD (Reference Energy Disaggregation Data Set) possui granularidade temporal de um segundo, com dados de 6 residências em um período de um mês. O Smart dataset possui granularidade de 1, 15 e 30 minutos, embora possua dados de 3 anos de consumo para 7 residências.
 
+Utiliza ARIMA sazonal para predição diária e mensal
+
 # Implementação
+Foi utilizado o Jupyter Notebook para implementar e visualizar os dados de consumo e predições dos datasets usados. Nele, é possível escolher qual dos dois datasets deseja-se carregar, visualizar o consumo instantâneo e diário/semanal/mensal de cada canal, e realizar a predição de consumo total ou para um eletrodoméstico específico.
+
+Possui os seguintes queries:
+
 Notebook jupyter - possui os seguintes queries
 É necessário utilizar a versão 1.2.0 do scipy
 conda install scipy=1.2.0
