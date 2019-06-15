@@ -1,8 +1,4 @@
-![diagrama](https://github.com/tiagoyukio12/TCC-2019/blob/master/doc/PCS3553_laboratorio_engenharia_software_II/diagrama.jpg)
-
-especificar flask e outros ferram
-
-Foram focados os seguintes RFs e NFs:
+Para realização do MVP, foram focados os seguintes RFs e NFs:
 
 RF001 | Informar histórico de consumo de energia por eletrodoméstico por meio de interface gráfica
 --- | ---
@@ -29,7 +25,8 @@ NF005 | Garantir conformidade da predição de consumo elétrico
 **Complemento** | Usar estimadores de comportamento de modelos estatísticos como Akaike Information Criterion (AIC) para definir o melhor modelo.
 
 # Projeto da Solução Técnica
-Erro quadrático entre validação e predição.
+![diagrama](https://i.imgur.com/JEO62D9.png)
+
 Os dados de consumo dos eletrodomésticos serão obtidos a partir de smart meters. Para garantir a integridade destas informações (**NF001**), deve-se utilizar redundância espacial, por meio de votação entre múltiplos sensores do mesmo eletrodoméstico, além de redundância temporal, comparando os resultados atuais com instantes anteriores para identificar possíveis erros de medição. Dos RFs e NFs focados, o NF001 é o único não implementado, devido à existência de data sets de consumo disponíveis publicamente para uso acadêmico.
 
 Para representação destes dados, foram utilizados dois datasets: REDD (Reference Energy Disaggregation Data Set) [1] e Smart [2].
