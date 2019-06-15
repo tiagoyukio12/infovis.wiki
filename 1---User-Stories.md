@@ -2,6 +2,10 @@ O perfil de usuário será estudado em mais detalhe a partir de questionário a 
 
 ![osterwalder](https://i.imgur.com/BEGsNpZ.png)
 
+# Mapa de Empatia
+
+![IHC](https://i.imgur.com/B2XPEYX.png?1)
+
 # Epic
 Como morador, quero monitorar o consumo de energia de minha residência para reduzir gastos e utilizar a energia mais conscientemente e de forma ecológica.
 
