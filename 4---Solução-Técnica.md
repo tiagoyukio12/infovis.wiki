@@ -56,6 +56,8 @@ Para realizar a comunicação com o usuário por meio de linguagem natural (**RF
 
 Foi utilizado o modelo de predição ARIMA, o qual permite estimar séries históricas dependentes de seus valores anteriores (AR - Auto Regressive), com médias variáveis (MA - Moving Average), e com graus de subtração em relação a valores anteriores (I - Integrated). Este modelo permite realizar a predição diária, semanal e mensal do consumo total ou por eletrodoméstico (**RF004**).
 
+Muitas vezes, é utilizada a versão simplificada do modelo, o ARMA, o qual não possui termo integrativo. Este modelo é geralmente usado para séries estacionárias, com média e variância invariantes no tempo.
+
 A principal variante utilizada neste projeto é o SARIMA, possibilitando considerar a sazonalidade das séries de consumo. Por exemplo, para frequências de amostragem diários, é interessante utilizar sazonalidade de 7 períodos, e para taxa mensal, de 12 períodos. O SARIMA não é utilizado para séries de períodos semanais, por possuírem períodos muito longos, de 52 semanas. Portanto, sua simplificação ARIMA é utilizada.
 
 O data set Smart possui também informações diárias de temperatura, umidade, visibilidade, temperatura ambiente, pressão, velocidade do vento, e precipitação. É possível utilizar o modelo ARIMAX para incorporar estas variáveis explicatórias à predição.
