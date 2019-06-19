@@ -26,7 +26,7 @@ NF005 | Garantir conformidade da predição de consumo elétrico
 **Complemento** | Usar estimadores de comportamento de modelos estatísticos como Akaike Information Criterion (AIC) para definir o melhor modelo.
 
 # Projeto da Solução Técnica
-![diagrama](https://i.imgur.com/RQ09lLE.png)
+![diagrama da arquitetura](https://i.imgur.com/qWU5uGR.png)
 
 Os dados de consumo dos eletrodomésticos serão obtidos a partir de smart meters. Para garantir a integridade destas informações (**NF001**), deve-se utilizar redundância espacial, por meio de votação entre múltiplos sensores do mesmo eletrodoméstico, além de redundância temporal, comparando os resultados atuais com instantes anteriores para identificar possíveis erros de medição. Dos RFs e NFs focados, o NF001 é o único não implementado, devido à existência de data sets de consumo disponíveis publicamente para uso acadêmico.
 
