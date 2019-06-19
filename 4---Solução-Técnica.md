@@ -30,6 +30,8 @@ NF005 | Garantir conformidade da predição de consumo elétrico
 
 Os dados de consumo dos eletrodomésticos serão obtidos a partir de smart meters. O método mais eficaz encontrado para realizar essas medições foi por meio de NILM (Non Intrusive Load Monitoring). Utilizando esta técnica, é possível deduzir o uso de aplicações individuais a partir de medições do consumo total da residência, reduzindo assim o custo de instalação e flexibilizando a sua utilização.
 
+![NILM](https://sites.google.com/site/researchbyzhang/_/rsrc/1546308413211/nilm/EV.jpg)
+
 Isto é feito identificando padrões específicos de consumo de cada aplicação. Por exemplo, geladeiras são caracterizadas pelo seu consumo em ondas retangulares de mesma amplitude, devido ao acionamento e desligamento por histerese. Máquinas de lavar possuem consumo irregular durante o uso, causado pelo torque para rotacionar as roupas dentro do aparelho.
 
 Para garantir a integridade destas informações (**NF001**), deve-se utilizar redundância espacial, por meio de votação entre múltiplos sensores do mesmo eletrodoméstico, além de redundância temporal, comparando os resultados atuais com instantes anteriores para identificar possíveis erros de medição. Dos RFs e NFs focados, o NF001 é o único não implementado, devido à existência de data sets de consumo disponíveis publicamente para uso acadêmico.
