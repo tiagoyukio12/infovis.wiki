@@ -28,7 +28,9 @@ NF005 | Garantir conformidade da predição de consumo elétrico
 # Projeto da Solução Técnica
 ![diagrama da arquitetura](https://i.imgur.com/P65b55b.png)
 
-Os dados de consumo dos eletrodomésticos serão obtidos a partir de smart meters. Para garantir a integridade destas informações (**NF001**), deve-se utilizar redundância espacial, por meio de votação entre múltiplos sensores do mesmo eletrodoméstico, além de redundância temporal, comparando os resultados atuais com instantes anteriores para identificar possíveis erros de medição. Dos RFs e NFs focados, o NF001 é o único não implementado, devido à existência de data sets de consumo disponíveis publicamente para uso acadêmico.
+Os dados de consumo dos eletrodomésticos serão obtidos a partir de smart meters. O método mais eficaz encontrado para realizar essas medições foi por meio de NILM (Non Intrusive Load Monitoring). Utilizando esta técnica, é possível deduzir o uso de aplicações individuais a partir de medições do consumo total da residência, reduzindo assim o custo de instalação e flexibilizando a sua utilização.
+
+Para garantir a integridade destas informações (**NF001**), deve-se utilizar redundância espacial, por meio de votação entre múltiplos sensores do mesmo eletrodoméstico, além de redundância temporal, comparando os resultados atuais com instantes anteriores para identificar possíveis erros de medição. Dos RFs e NFs focados, o NF001 é o único não implementado, devido à existência de data sets de consumo disponíveis publicamente para uso acadêmico.
 
 Para representação destes dados, foram utilizados dois datasets: REDD (Reference Energy Disaggregation Data Set) [1] e Smart [2].
 
