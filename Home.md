@@ -3,6 +3,8 @@ Trabalho de conclusão de curso de Engenharia Elétrica - Ênfase em Computaçã
 
 # Índice
 
+[[0 - Instalação]]
+
 [[1 - User Stories]]
 
 [[2 - Protótipos]]
