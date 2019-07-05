@@ -1,4 +1,4 @@
-# Guia de Instalação
+# Instalação
 
 ## Pré-requisitos
 Para executar o notebook, é necessário ter o [Python 3.6](https://www.python.org/downloads/) e [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/) instalados.\
