@@ -13,11 +13,7 @@ Ative o ambiente virtual com o comando:\
 `conda activate myenv`
 
 Instale as bibliotecas necessárias para o projeto:\
-`conda install matplotlib`\
-`conda install numpy`\
-`conda install pandas`\
-`conda install pmdarima`\
-`conda install statsmodels`
+`yes y | (conda install matplotlib && conda install numpy && conda install pandas && conda install statsmodels && pip install pmdarima)`
 
 ## Abrir o Jupyter Notebook
 Ainda no ambiente virtual, execute o seguinte comando:\
